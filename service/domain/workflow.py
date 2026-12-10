@@ -23,12 +23,24 @@ def recommend(db, data):
     return dispatches.compose(db, data, rules)
 
 
+def inspect_recommendation(db, data):
+    return dispatches.inspect(db, data, rules)
+
+
+def release_rotation(db, data):
+    return dispatches.release(db, data, rules)
+
+
+def inspect_release(db, data):
+    return dispatches.receipt_detail(db, data, rules)
+
+
 ACTIONS = {
     "stage-waterfront-guide-roster": stage,
     "publish-shade-rotation-supply": inventory.publish,
     "measure-waterfront-coverage": record,
     "rank-waterfront-shade-rotation": recommend,
-    "release-guide-rotation": dispatches.release,
+    "release-guide-rotation": release_rotation,
     "inventory-history": inventory.history,
     "diagnose-incidents": diagnostics.review,
     "incident-history": diagnostics.events,
@@ -38,10 +50,20 @@ ACTIONS = {
     "list-measurement-streams": observations.streams,
     "inspect-measurements-at": observations.by_time,
     "compare-measurement-frames": observations.difference,
-    "inspect-recommendation": dispatches.inspect,
-    "inspect-release": dispatches.receipt_detail,
+    "inspect-recommendation": inspect_recommendation,
+    "inspect-release": inspect_release,
     "list-releases": dispatches.release_history,
     **getattr(rules, "ACTIONS", {}),
 }
 
 REPLAY_ACTIONS = set()
+
+# These actions compute rotations or arbitrate openings: they run on a deferred
+# (read-snapshot) transaction with a short write phase, so one event's scheduling
+# does not block the other event's requests.
+DEFERRED_ACTIONS = {
+    "rank-waterfront-shade-rotation",
+    "release-guide-rotation",
+    "inspect-recommendation",
+    "inspect-release",
+}

@@ -1,0 +1,577 @@
+[
+  {
+    "action": "stage-waterfront-guide-roster",
+    "data": {
+      "feed": "shared-pool",
+      "rows": [
+        {
+          "id": "pier",
+          "kind": "zone",
+          "shade": false,
+          "demand": 1
+        },
+        {
+          "id": "arcade",
+          "kind": "zone",
+          "shade": true,
+          "demand": 3
+        },
+        {
+          "id": "gallery",
+          "kind": "zone",
+          "shade": true,
+          "demand": 3
+        },
+        {
+          "id": "deck",
+          "kind": "zone",
+          "shade": true,
+          "demand": 3
+        },
+        {
+          "id": "lawn",
+          "kind": "zone",
+          "shade": true,
+          "demand": 3
+        },
+        {
+          "id": "pro00",
+          "kind": "volunteer",
+          "zones": [
+            "pier",
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 5,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "pro01",
+          "kind": "volunteer",
+          "zones": [
+            "pier",
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 5,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "pro02",
+          "kind": "volunteer",
+          "zones": [
+            "pier",
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 5,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "pro03",
+          "kind": "volunteer",
+          "zones": [
+            "pier",
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 5,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new00",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new01",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new02",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new03",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new04",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new05",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new06",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new07",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new08",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new09",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new10",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new11",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new12",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new13",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new14",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        },
+        {
+          "id": "new15",
+          "kind": "volunteer",
+          "zones": [
+            "arcade",
+            "gallery",
+            "deck",
+            "lawn"
+          ],
+          "experience": 1,
+          "from_at": 1796673600,
+          "until_at": 1796846400,
+          "max_heat_seconds": 10800
+        }
+      ]
+    },
+    "expect": {
+      "accepted": 25
+    }
+  },
+  {
+    "action": "publish-shade-rotation-supply",
+    "data": {
+      "feed": "shared-pool",
+      "expected_version": 0,
+      "reason": "核定交班清单"
+    },
+    "expect": {
+      "version": 1
+    }
+  },
+  {
+    "action": "measure-waterfront-coverage",
+    "data": {
+      "stream": "walk-in",
+      "inventory_version": 1,
+      "revision": 1,
+      "observed_at": 1796760000,
+      "measurements": [
+        {
+          "event": "early-duty",
+          "kind": "duty",
+          "volunteer": "pro00",
+          "zone": "pier",
+          "start_at": 1796756400,
+          "end_at": 1796756500
+        }
+      ]
+    },
+    "expect": {
+      "revision": 1,
+      "incident_count": 0
+    }
+  },
+  {
+    "action": "measure-waterfront-coverage",
+    "data": {
+      "stream": "group-tour",
+      "inventory_version": 1,
+      "revision": 1,
+      "observed_at": 1796760000,
+      "measurements": [
+        {
+          "event": "early-duty",
+          "kind": "duty",
+          "volunteer": "pro00",
+          "zone": "pier",
+          "start_at": 1796756400,
+          "end_at": 1796756500
+        }
+      ]
+    },
+    "expect": {
+      "revision": 1,
+      "incident_count": 0
+    }
+  },
+  {
+    "action": "rank-waterfront-shade-rotation",
+    "data": {
+      "request_id": "walk-big",
+      "stream": "walk-in",
+      "posts": [
+        {
+          "zone": "pier",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "arcade",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "gallery",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "deck",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "lawn",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        }
+      ],
+      "heat_minutes": 180,
+      "rest_minutes": 15,
+      "sale": {
+        "kind": "individual",
+        "stop_at": 1796763600,
+        "paid": false
+      }
+    },
+    "expect": {
+      "status": "ready"
+    }
+  },
+  {
+    "action": "rank-waterfront-shade-rotation",
+    "data": {
+      "request_id": "group-big",
+      "stream": "group-tour",
+      "posts": [
+        {
+          "zone": "pier",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "arcade",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "gallery",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "deck",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "lawn",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        }
+      ],
+      "heat_minutes": 180,
+      "rest_minutes": 15,
+      "sale": {
+        "kind": "group",
+        "stop_at": 1796767200,
+        "paid": true
+      }
+    },
+    "expect": {
+      "status": "ready"
+    }
+  },
+  {
+    "action": "inspect-recommendation",
+    "data": {
+      "request_id": "walk-big"
+    },
+    "expect": {
+      "validity": "staff_reserved"
+    }
+  },
+  {
+    "action": "inspect-recommendation",
+    "data": {
+      "request_id": "group-big"
+    },
+    "expect": {
+      "validity": "ready"
+    }
+  },
+  {
+    "action": "release-guide-rotation",
+    "data": {
+      "request_id": "walk-big",
+      "receipt": "walk-receipt",
+      "operator": "walk-gate",
+      "option_id": "new00+new01+new02+new03+new04+new05+new06+new07+new08+pro00+pro01+pro02+pro03",
+      "released_at": 1796760060
+    },
+    "error": 409
+  },
+  {
+    "action": "release-guide-rotation",
+    "data": {
+      "request_id": "group-big",
+      "receipt": "group-receipt",
+      "operator": "group-gate",
+      "option_id": "new00+new01+new02+new03+new04+new05+new06+new07+new08+pro00+pro01+pro02+pro03",
+      "released_at": 1796760060
+    },
+    "expect": {
+      "status": "released"
+    }
+  },
+  {
+    "action": "inspect-recommendation",
+    "data": {
+      "request_id": "walk-big"
+    },
+    "expect": {
+      "validity": "options_committed"
+    }
+  },
+  {
+    "action": "rank-waterfront-shade-rotation",
+    "data": {
+      "request_id": "walk-big-2",
+      "stream": "walk-in",
+      "posts": [
+        {
+          "zone": "pier",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "arcade",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "gallery",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "deck",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        },
+        {
+          "zone": "lawn",
+          "start_at": 1796763600,
+          "end_at": 1796767200
+        }
+      ],
+      "heat_minutes": 180,
+      "rest_minutes": 15,
+      "sale": {
+        "kind": "individual",
+        "stop_at": 1796763600,
+        "paid": false
+      }
+    },
+    "expect": {
+      "status": "no_match"
+    }
+  },
+  {
+    "action": "inspect-release",
+    "data": {
+      "receipt": "group-receipt"
+    },
+    "expect": {
+      "current_validity": "ready",
+      "status": "released"
+    }
+  }
+]

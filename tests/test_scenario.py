@@ -24,6 +24,13 @@ class OperatorScenario(unittest.TestCase):
         self.assertTrue(app.recent_actions())
         self.assertTrue(all(step.action in ACTIONS for step in steps))
 
+    def test_openings_scenario_replays_arbitration(self):
+        app = Application(self.path, configure, ACTIONS)
+        steps = load_steps(FIXTURE_DIRECTORY / "openings.json")
+        results = play(app, steps)
+        self.assertEqual(results["passed"], len(steps))
+        self.assertTrue(all(step.action in ACTIONS for step in steps))
+
     def test_cli_returns_json_even_for_action_errors(self):
         first_step = load_steps(FIXTURE_DIRECTORY / "demo.json")[0]
         completed = subprocess.run(

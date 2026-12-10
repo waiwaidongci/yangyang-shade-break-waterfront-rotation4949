@@ -1,5 +1,5 @@
 """Test immutable proposals and release guard under later facts and replays."""
-from service.domain import dispatches
+from service.domain import dispatches, shade_rotation
 from service.errors import ServiceError
 from tests.test_domain_workflow import Workbench
 
@@ -17,7 +17,7 @@ class DispatchTests(Workbench):
         issued = self.run_step(3)
         self.run_step(4)
         with self.app.storage.connection() as db:
-            checked = dispatches.inspect(db, {"request_id": issued["request_id"]})
+            checked = dispatches.inspect(db, {"request_id": issued["request_id"]}, shade_rotation)
         self.assertEqual(checked["status"], "ready")
         self.assertEqual(checked["validity"], "measurements_moved")
 

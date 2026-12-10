@@ -45,9 +45,11 @@ class Storage:
 
     @staticmethod
     @contextmanager
-    def transaction(db):
-        # A single reservation avoids a deferred-reader upgrade race in WAL.
-        db.execute("BEGIN IMMEDIATE")
+    def transaction(db, immediate=True):
+        # IMMEDIATE takes a single reservation and avoids a deferred-reader upgrade
+        # race in WAL. Deferred transactions are for read-heavy actions whose caller
+        # retries when the upgrade loses that race.
+        db.execute("BEGIN IMMEDIATE" if immediate else "BEGIN")
         try:
             yield
             db.commit()
