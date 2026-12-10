@@ -1,0 +1,53 @@
+{
+  "feed": "morning-sheet",
+  "rows": [
+    {
+      "id": "pier",
+      "kind": "zone",
+      "shade": false,
+      "demand": 1
+    },
+    {
+      "id": "arcade",
+      "kind": "zone",
+      "shade": true,
+      "demand": 1
+    },
+    {
+      "id": "lin",
+      "kind": "volunteer",
+      "zones": [
+        "pier",
+        "arcade"
+      ],
+      "experience": 3,
+      "from_at": 1796745600,
+      "until_at": 1796781600,
+      "max_heat_seconds": 1800
+    },
+    {
+      "id": "mara",
+      "kind": "volunteer",
+      "zones": [
+        "pier",
+        "arcade"
+      ],
+      "experience": 4,
+      "from_at": 1796745600,
+      "until_at": 1796781600,
+      "max_heat_seconds": 1800
+    },
+    {
+      "id": "invalid-guide",
+      "kind": "volunteer",
+      "zones": [
+        "pier",
+        "arcade"
+      ],
+      "experience": 8,
+      "from_at": 1796745600,
+      "until_at": 1796781600,
+      "max_heat_seconds": 1800
+    }
+  ]
+}

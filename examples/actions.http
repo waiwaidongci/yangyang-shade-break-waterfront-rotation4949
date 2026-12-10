@@ -1,0 +1,143 @@
+@base = http://127.0.0.1:19909
+
+GET {{base}}/health
+
+###
+
+GET {{base}}/v1/actions
+
+###
+
+# 1. Expected HTTP 200
+POST {{base}}/v1/actions/stage-waterfront-guide-roster
+Content-Type: application/json
+
+{
+  "feed": "morning-sheet",
+  "rows": [
+    {
+      "id": "pier",
+      "kind": "zone",
+      "shade": false,
+      "demand": 1
+    },
+    {
+      "id": "arcade",
+      "kind": "zone",
+      "shade": true,
+      "demand": 1
+    },
+    {
+      "id": "lin",
+      "kind": "volunteer",
+      "zones": [
+        "pier",
+        "arcade"
+      ],
+      "experience": 3,
+      "from_at": 1796745600,
+      "until_at": 1796781600,
+      "max_heat_seconds": 1800
+    },
+    {
+      "id": "mara",
+      "kind": "volunteer",
+      "zones": [
+        "pier",
+        "arcade"
+      ],
+      "experience": 4,
+      "from_at": 1796745600,
+      "until_at": 1796781600,
+      "max_heat_seconds": 1800
+    },
+    {
+      "id": "invalid-guide",
+      "kind": "volunteer",
+      "zones": [
+        "pier",
+        "arcade"
+      ],
+      "experience": 8,
+      "from_at": 1796745600,
+      "until_at": 1796781600,
+      "max_heat_seconds": 1800
+    }
+  ]
+}
+
+###
+
+# 2. Expected HTTP 200
+POST {{base}}/v1/actions/publish-shade-rotation-supply
+Content-Type: application/json
+
+{
+  "feed": "morning-sheet",
+  "expected_version": 0,
+  "reason": "核对过的交班清单"
+}
+
+###
+
+# 3. Expected HTTP 200
+POST {{base}}/v1/actions/measure-waterfront-coverage
+Content-Type: application/json
+
+{
+  "stream": "operator-round",
+  "inventory_version": 1,
+  "revision": 1,
+  "observed_at": 1796760000,
+  "measurements": [
+    {
+      "event": "morning-duty",
+      "kind": "duty",
+      "volunteer": "lin",
+      "zone": "pier",
+      "start_at": 1796756400,
+      "end_at": 1796757300
+    },
+    {
+      "event": "expected-pier",
+      "kind": "required",
+      "volunteer": "none",
+      "zone": "pier",
+      "start_at": 1796756400,
+      "end_at": 1796757300
+    },
+    {
+      "event": "shade-rest",
+      "kind": "rest",
+      "volunteer": "lin",
+      "zone": "arcade",
+      "start_at": 1796757300,
+      "end_at": 1796758200
+    }
+  ]
+}
+
+###
+
+# 4. Expected HTTP 200
+POST {{base}}/v1/actions/rank-waterfront-shade-rotation
+Content-Type: application/json
+
+{
+  "request_id": "original-plan",
+  "stream": "operator-round",
+  "posts": [
+    {
+      "zone": "pier",
+      "start_at": 1796761500,
+      "end_at": 1796762100
+    },
+    {
+      "zone": "arcade",
+      "start_at": 1796761500,
+      "end_at": 1796762100
+    }
+  ],
+  "heat_minutes": 30,
+  "rest_minutes": 15
+}
